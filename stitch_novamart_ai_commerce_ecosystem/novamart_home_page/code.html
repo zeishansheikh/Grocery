@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Novamart - The Future of Shopping</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#d9eaa1",
+                      "tertiary-fixed": "#d2eca2",
+                      "on-secondary-fixed": "#261a00",
+                      "on-tertiary-fixed": "#131f00",
+                      "on-primary-fixed": "#161e00",
+                      "surface-bright": "#fff9ed",
+                      "primary": "#536127",
+                      "on-surface-variant": "#46483c",
+                      "on-tertiary-container": "#f5ffdd",
+                      "on-primary-fixed-variant": "#3e4c14",
+                      "on-tertiary-fixed-variant": "#394d14",
+                      "primary-fixed-dim": "#bdce88",
+                      "surface-container-highest": "#e9e2d2",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#e3c282",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#647b3d",
+                      "on-secondary-fixed-variant": "#5a430f",
+                      "surface-container-high": "#efe8d8",
+                      "secondary": "#735b25",
+                      "background": "#fff9ed",
+                      "surface-container-low": "#faf3e3",
+                      "inverse-surface": "#333026",
+                      "secondary-fixed": "#ffdea0",
+                      "secondary-container": "#fedb99",
+                      "on-primary-container": "#f9ffdb",
+                      "inverse-primary": "#bdce88",
+                      "surface": "#fff9ed",
+                      "tertiary-fixed-dim": "#b6d088",
+                      "on-error": "#ffffff",
+                      "outline": "#76786a",
+                      "surface-variant": "#e9e2d2",
+                      "primary-container": "#6b7a3d",
+                      "surface-dim": "#e0d9ca",
+                      "on-tertiary": "#ffffff",
+                      "on-background": "#1e1c12",
+                      "on-secondary-container": "#785f29",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#4c6227",
+                      "surface-tint": "#56642a",
+                      "on-surface": "#1e1c12",
+                      "outline-variant": "#c6c8b8",
+                      "surface-container": "#f4eddd",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#f7f0e0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "card": "24px",
+                      "button": "16px"
+              },
+              "spacing": {
+                      "margin-tablet": "32px",
+                      "stack-lg": "48px",
+                      "base": "8px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "16px",
+                      "stack-sm": "12px",
+                      "container-max": "1440px",
+                      "gutter": "24px",
+                      "stack-md": "24px",
+                      "card-pad": "32px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Hanken Grotesk"],
+                      "label-sm": ["Manrope"],
+                      "body-md": ["Manrope"],
+                      "display-lg-mobile": ["Hanken Grotesk"],
+                      "body-lg": ["Manrope"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "display-lg": ["Hanken Grotesk"],
+                      "label-md": ["Manrope"]
+              },
+              "fontSize": {
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+              },
+              "boxShadow": {
+                  "level-1": "0px 10px 30px rgba(107, 122, 61, 0.05)",
+                  "level-2": "0px 20px 50px rgba(31, 31, 31, 0.08)"
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #EDE6D6; /* Soft Beige */
+        }
+      </style>
+</head>
+<body class="antialiased text-on-background">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface-bright dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none w-full">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<div class="flex items-center gap-4">
+<img alt="Novamart Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1QB42KZNTgwtlTmy8qyx-x6GHcUvG18iWVujoq5eqFxGoEnQBV7bZVvI4Ec-BizWHOH5KaR7R8I5RLQWoi5BHNJBuYihrnHWVzwQf8KuZcJZqi-t4S8XQ4aNqhCoPMi33cbXd0ZTg5lXXR0Z0aVOPvqdp8O8KLPWzxJgdJDLJlyaOoEuVKPTP2d3uCVLFri6C7jB4g6-a6TnppfyEefYInNWYEsS7nZK8LzOPKslo9_ku7TBqxiVSQ7rtMgr1IV2uPZcrSJeGhxs"/>
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">Novamart</span>
+</div>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Malls</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Curated</a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-4 text-on-surface-variant">
+<button class="hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">location_on</span></button>
+<button class="hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">favorite</span></button>
+<button class="hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">shopping_cart</span></button>
+<button class="hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">account_circle</span></button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg space-y-stack-lg">
+<!-- Hero Section -->
+<section class="relative w-full rounded-card overflow-hidden h-[600px] flex items-center shadow-level-1">
+<img alt="Hero Background" class="absolute inset-0 w-full h-full object-cover" data-alt="A bright, modern luxury shopping environment showcasing clean architectural lines, warm natural lighting, and elegant product displays. The scene exudes a mature, composed aesthetic with a soft beige and ivory color palette, accented by subtle olive greens. It feels like a premium, highly curated modern heritage retail space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjOKyAmSeC2FPPF2VIHtHuLnUY4B-314a3NeSCvKiku2Nrptz8Y-wIcqreJrQ0LGBmL6W-ojf_pzBtGM7nGBxDLUuRF7S4JHMmBcWO4QgCJfAfKYH_mAG0TFnrcpMC3L7YebJQA8Vo0wDqjs17CW56DSMwMy4PLIMSKQbWNMTwVHHBxq65_GjIsQZpQHdwjnGoOKiAHd971WODOKHSK_LfAv-46yqq3G7wc9vSQJEuxJkswIbDofrpV_uT1MsB6zZrJBm70zn2Ufo"/>
+<div class="absolute inset-0 bg-surface-bright/80 backdrop-blur-sm"></div>
+<div class="relative z-10 w-full max-w-3xl mx-auto text-center px-6">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg text-primary mb-6">The Future of Shopping is Here</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10">Experience multi-mall orchestration with intelligent curation. Your personal luxury concierge.</p>
+<!-- AI Search Bar -->
+<div class="relative w-full max-w-2xl mx-auto">
+<div class="flex items-center bg-[#FFFDF8] rounded-full shadow-level-2 border border-secondary-container p-2 pl-6">
+<span class="material-symbols-outlined text-secondary mr-3">auto_awesome</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface placeholder-on-surface-variant" placeholder="Ask AI to find anything across all malls..." type="text"/>
+<button class="bg-primary text-on-primary rounded-full px-6 py-3 text-label-md font-label-md hover:bg-tertiary transition-colors ml-2 flex items-center gap-2">
+                            Search
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Discovery Widget & Trending Grids -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Discovery Widget (Left Column) -->
+<div class="lg:col-span-4 bg-[#FFFDF8] rounded-card shadow-level-1 p-card-pad flex flex-col gap-6">
+<h2 class="text-headline-sm font-headline-sm text-on-background">Discover Hubs</h2>
+<div class="space-y-4 flex-grow">
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors border border-transparent hover:border-outline-variant" href="#">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">storefront</span>
+</div>
+<div>
+<h3 class="text-label-md font-label-md text-on-background">Metro Center</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant">2.4 miles away • Premium</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors border border-transparent hover:border-outline-variant" href="#">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">shopping_bag</span>
+</div>
+<div>
+<h3 class="text-label-md font-label-md text-on-background">The Galleria</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant">5.1 miles away • Luxury</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors border border-transparent hover:border-outline-variant" href="#">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">local_mall</span>
+</div>
+<div>
+<h3 class="text-label-md font-label-md text-on-background">Riverside Outlet</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant">12 miles away • Deals</p>
+</div>
+</a>
+</div>
+<button class="w-full py-3 border border-outline text-on-surface-variant rounded-button text-label-md font-label-md hover:bg-surface-container-low transition-colors mt-auto">View All Malls</button>
+</div>
+<!-- Trending Products (Right Columns) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<div class="flex justify-between items-end">
+<h2 class="text-headline-sm font-headline-sm text-on-background">Trending Curations</h2>
+<a class="text-label-md font-label-md text-primary hover:underline" href="#">See all</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter h-full">
+<!-- Product Card 1 -->
+<div class="bg-[#FFFDF8] rounded-card shadow-level-1 overflow-hidden flex flex-col group cursor-pointer">
+<div class="h-48 bg-surface-container-high relative overflow-hidden">
+<img alt="Product Image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully styled flat lay of premium leather accessories, including a minimalist olive green handbag and a textured wallet, resting on a clean ivory surface. Soft, diffused lighting enhances the high-quality textures, embodying a modern luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-4-RbA8qUwoOZhOdqYLBhjRhE0mebU-tzHXypGt_O6qTA3oojBdAdVGvLSlWOBWh0P45CsjYqLCxR1kqjnfiYB6WH6LCyVmMgO-JcxZMiJm9WB3sb8g5RU43Xszu9Kimp8F-U01n4A1n96MlcgnGz5TeMqhzpL5ZKN_q_WyksyVk4Z93MiFk95lII4uLjtmYGxwwZAmpBc3pbadT03KjD7_UMfwnWQHIyDJQImzkvhj6-k1V4jTiHXHIVyPyf0-g-wkNrXX0KrDU"/>
+<div class="absolute top-4 right-4 bg-[#FFFDF8] rounded-full p-2 shadow-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">favorite</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-sm font-label-sm text-secondary mb-2 uppercase tracking-wider">Accessories</span>
+<h3 class="text-body-md font-body-md text-on-background font-semibold mb-1">Olive Leather Tote</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-4">From The Galleria</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-body-lg font-body-lg text-primary">$345</span>
+<button class="w-10 h-10 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary flex items-center justify-center transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-[#FFFDF8] rounded-card shadow-level-1 overflow-hidden flex flex-col group cursor-pointer">
+<div class="h-48 bg-surface-container-high relative overflow-hidden">
+<img alt="Product Image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist arrangement of high-end skincare products on a soft beige background. The bottles feature clean, elegant typography. The lighting is bright and even, casting soft shadows that highlight the premium nature of the beauty items in a serene, curated setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZHwWv0pTkbvOOO-fXQeQLYcyCuuNaj8x8vYa2nc9UGNbjlMzYzA83Xje5sqx-Vm28gf2xIDsq7tfHpL4VvAGGpfRr-7F_FXcRNwwhzAjSvwW-7r5d-MQ22s_wpx23_IC8LG3U157ds4qe7Kw0gftRmgCCR5u59ibTQAzsBFRgWLF0JNXhr4f_wKhccKi0m6jq3YbI_o7JXqaNIMmZRk3UFXzyyquvy5s6W2QOa-6eqctp8o0b5t4XnhgSzUYy7jAV6-Bpteveq6Y"/>
+<div class="absolute top-4 right-4 bg-[#FFFDF8] rounded-full p-2 shadow-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">favorite</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="text-label-sm font-label-sm text-secondary mb-2 uppercase tracking-wider">Beauty</span>
+<h3 class="text-body-md font-body-md text-on-background font-semibold mb-1">Botanical Serum Set</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-4">From Metro Center</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="text-body-lg font-body-lg text-primary">$120</span>
+<button class="w-10 h-10 rounded-full bg-surface-container hover:bg-primary hover:text-on-primary flex items-center justify-center transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-dim mt-stack-lg">
+<div class="w-full py-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="flex flex-col gap-4">
+<span class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed">Novamart</span>
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-on-surface">© 2024 Novamart Ecosystem. A Modern Heritage Experience.</p>
+</div>
+<div class="flex flex-col gap-4 md:col-span-3">
+<div class="flex flex-wrap gap-8">
+<a class="text-on-surface-variant dark:text-on-surface text-body-md font-body-md hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">About Novamart</a>
+<a class="text-on-surface-variant dark:text-on-surface text-body-md font-body-md hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Mall Partnerships</a>
+<a class="text-on-surface-variant dark:text-on-surface text-body-md font-body-md hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface text-body-md font-body-md hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-on-surface text-body-md font-body-md hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Concierge Services</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

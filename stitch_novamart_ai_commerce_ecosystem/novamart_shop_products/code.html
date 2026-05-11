@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Novamart - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#d9eaa1",
+                    "tertiary-fixed": "#d2eca2",
+                    "on-secondary-fixed": "#261a00",
+                    "on-tertiary-fixed": "#131f00",
+                    "on-primary-fixed": "#161e00",
+                    "surface-bright": "#fff9ed",
+                    "primary": "#536127",
+                    "on-surface-variant": "#46483c",
+                    "on-tertiary-container": "#f5ffdd",
+                    "on-primary-fixed-variant": "#3e4c14",
+                    "on-tertiary-fixed-variant": "#394d14",
+                    "primary-fixed-dim": "#bdce88",
+                    "surface-container-highest": "#e9e2d2",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#e3c282",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#647b3d",
+                    "on-secondary-fixed-variant": "#5a430f",
+                    "surface-container-high": "#efe8d8",
+                    "secondary": "#735b25",
+                    "background": "#fff9ed",
+                    "surface-container-low": "#faf3e3",
+                    "inverse-surface": "#333026",
+                    "secondary-fixed": "#ffdea0",
+                    "secondary-container": "#fedb99",
+                    "on-primary-container": "#f9ffdb",
+                    "inverse-primary": "#bdce88",
+                    "surface": "#fff9ed",
+                    "tertiary-fixed-dim": "#b6d088",
+                    "on-error": "#ffffff",
+                    "outline": "#76786a",
+                    "surface-variant": "#e9e2d2",
+                    "primary-container": "#6b7a3d",
+                    "surface-dim": "#e0d9ca",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1e1c12",
+                    "on-secondary-container": "#785f29",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#4c6227",
+                    "surface-tint": "#56642a",
+                    "on-surface": "#1e1c12",
+                    "outline-variant": "#c6c8b8",
+                    "surface-container": "#f4eddd",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f7f0e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px",
+                    "2xl": "1rem",
+                    "3xl": "1.5rem"
+            },
+            "spacing": {
+                    "margin-tablet": "32px",
+                    "stack-lg": "48px",
+                    "base": "8px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "12px",
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "headline-sm": [
+                            "Hanken Grotesk"
+                    ],
+                    "label-sm": [
+                            "Manrope"
+                    ],
+                    "body-md": [
+                            "Manrope"
+                    ],
+                    "display-lg-mobile": [
+                            "Hanken Grotesk"
+                    ],
+                    "body-lg": [
+                            "Manrope"
+                    ],
+                    "headline-md": [
+                            "Hanken Grotesk"
+                    ],
+                    "display-lg": [
+                            "Hanken Grotesk"
+                    ],
+                    "label-md": [
+                            "Manrope"
+                    ]
+            },
+            "fontSize": {
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.04em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            },
+            boxShadow: {
+                'level-1': '0px 10px 30px rgba(107, 122, 61, 0.05)',
+                'level-2': '0px 20px 50px rgba(31, 31, 31, 0.08)',
+                'ai-glow': '0 0 15px rgba(254, 219, 153, 0.3)',
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { background-color: #EDE6D6; } /* Soft Beige base */
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface-bright border-b border-outline-variant shadow-sm w-full sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</div>
+<a class="text-headline-md font-headline-md font-bold text-primary tracking-tight" href="#">Novamart</a>
+</div>
+<!-- AI Discovery Bar (Search) -->
+<div class="hidden md:flex flex-1 max-w-xl mx-8 relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-secondary">auto_awesome</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-3 bg-[#F7F3EB] border-transparent rounded-xl text-on-surface focus:border-primary focus:ring-0 shadow-ai-glow transition-all" placeholder="Ask AI: Find best rice under 5000 in Lagos..." type="text" value="Best rice under 5000"/>
+<div class="absolute inset-y-0 right-0 pr-2 flex items-center">
+<button class="bg-secondary text-on-secondary p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+</button>
+</div>
+</div>
+<!-- Navigation Links & Actions -->
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-6 items-center h-full">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Malls</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">New Arrivals</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md transition-colors duration-200" href="#">Curated</a>
+</div>
+<div class="flex gap-4 items-center">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">location_on</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">favorite</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-error text-on-error text-[10px] font-bold px-1.5 py-0.5 rounded-full">3</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200"><span class="material-symbols-outlined">account_circle</span></button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Layout Grid -->
+<div class="flex-1 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="hidden lg:block w-64 shrink-0">
+<div class="sticky top-32 space-y-stack-md bg-[#FFFDF8] rounded-3xl p-6 shadow-level-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary">tune</span>
+<h3 class="text-body-lg font-body-lg font-semibold text-on-surface">AI Smart Filters</h3>
+</div>
+<hr class="border-outline-variant opacity-50"/>
+<!-- Mall Filter -->
+<div class="space-y-3">
+<h4 class="text-label-md font-label-md text-on-surface-variant">Available In</h4>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="form-checkbox text-primary rounded border-outline-variant focus:ring-primary h-5 w-5 bg-[#F7F3EB]" type="checkbox"/>
+<span class="text-body-md font-body-md text-on-surface">Mega Plaza (12)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="form-checkbox text-primary rounded border-outline-variant focus:ring-primary h-5 w-5 bg-[#F7F3EB]" type="checkbox"/>
+<span class="text-body-md font-body-md text-on-surface">Ikeja City Mall (8)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="form-checkbox text-primary rounded border-outline-variant focus:ring-primary h-5 w-5 bg-[#F7F3EB]" type="checkbox"/>
+<span class="text-body-md font-body-md text-on-surface">Palms Mall (4)</span>
+</label>
+</div>
+</div>
+<hr class="border-outline-variant opacity-50"/>
+<!-- Price Range -->
+<div class="space-y-3">
+<h4 class="text-label-md font-label-md text-on-surface-variant">Price Range (₦)</h4>
+<div class="flex items-center gap-2">
+<input class="w-full bg-[#F7F3EB] border-transparent rounded-xl text-body-md focus:border-primary focus:ring-0 p-3" placeholder="Min" type="number"/>
+<span class="text-on-surface-variant">-</span>
+<input class="w-full bg-[#F7F3EB] border-transparent rounded-xl text-body-md focus:border-primary focus:ring-0 p-3" placeholder="5000" type="number" value="5000"/>
+</div>
+</div>
+<hr class="border-outline-variant opacity-50"/>
+<!-- Category -->
+<div class="space-y-3">
+<h4 class="text-label-md font-label-md text-on-surface-variant">Category</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary text-on-primary rounded-full text-label-sm font-label-sm cursor-pointer">Grains &amp; Rice</span>
+<span class="px-3 py-1 bg-[#EDE6D6] text-on-surface-variant rounded-full text-label-sm font-label-sm hover:bg-surface-variant cursor-pointer transition-colors">Groceries</span>
+<span class="px-3 py-1 bg-[#EDE6D6] text-on-surface-variant rounded-full text-label-sm font-label-sm hover:bg-surface-variant cursor-pointer transition-colors">Pantry</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 min-w-0">
+<!-- Dynamic Header -->
+<div class="mb-stack-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-[#FFFDF8] p-6 rounded-3xl shadow-level-1 border border-outline-variant/20">
+<div>
+<h1 class="text-headline-sm font-headline-sm text-on-surface mb-1">
+                        AI Results for <span class="text-primary italic">"Best rice under 5000"</span>
+</h1>
+<p class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+                        Searching across top malls in Lagos
+                    </p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-label-md font-label-md text-on-surface-variant">Sort by:</span>
+<select class="bg-[#F7F3EB] border-transparent rounded-xl text-body-md focus:border-primary focus:ring-0 py-2 pl-4 pr-8 cursor-pointer">
+<option>AI Recommendation</option>
+<option>Price: Low to High</option>
+<option>Fastest Delivery</option>
+</select>
+</div>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group hover:shadow-level-2 transition-shadow duration-300 flex flex-col h-full border border-transparent hover:border-primary/20">
+<div class="relative aspect-square w-full bg-[#F7F3EB] overflow-hidden">
+<div class="absolute top-4 left-4 z-10 flex flex-col gap-2">
+<span class="bg-[#f2dfbe] text-[#5a430f] text-label-sm font-label-sm px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span> Top Match
+                            </span>
+</div>
+<button class="absolute top-4 right-4 z-10 w-10 h-10 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<img alt="Premium Long Grain Parboiled Rice" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium bag of long grain parboiled rice sitting on a clean, ivory white kitchen counter. Soft, warm natural lighting highlights the texture of the packaging. The setting is minimalist and modern, evoking a sense of quality and organic luxury. The overall color palette features soft beiges and warm whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJVfTyCzBJI6HDa2R6bxAGHDhcJHbMkj8rHGDaotLYGO94GV5W7fmGTnsi7xIDnXOGtPpOy7ToyBadrL5J9i1EQDoQS-r_yAPoGi5kI45AUAjGDlCHZ2GJFWG_QDR_d_G6XZQFZwMiBHv2v5lyw2jlxgMZwfKQZyKou78Skr7-ziBjhIyBE4-njJEGUiPatMnXPa3XrxI8mMQm5QSaqsPfIrvxxBEQArdQg0uF--9-1YLwdSji6ph6wYUcQia1c4ll9gWRtadr2I"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-2 mb-2 text-label-sm font-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+                            Mega Plaza Supermarket
+                        </div>
+<h3 class="text-body-lg font-body-lg font-semibold text-on-surface mb-2 line-clamp-2 group-hover:text-primary transition-colors">Royal Stallion Premium Long Grain Parboiled Rice 1kg</h3>
+<div class="mt-auto pt-4 space-y-4">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">₦ 4,850</span>
+</div>
+<div class="text-right text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1 justify-end">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> Today, 2PM
+                                </div>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary rounded-[16px] font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span> Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group hover:shadow-level-2 transition-shadow duration-300 flex flex-col h-full border border-transparent hover:border-primary/20">
+<div class="relative aspect-square w-full bg-[#F7F3EB] overflow-hidden">
+<div class="absolute top-4 left-4 z-10 flex flex-col gap-2">
+<span class="bg-[#F7F3EB] border border-outline-variant/30 text-on-surface-variant text-label-sm font-label-sm px-3 py-1 rounded-full shadow-sm">
+                                Best Value
+                            </span>
+</div>
+<button class="absolute top-4 right-4 z-10 w-10 h-10 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<img alt="Mama Gold Pure White Rice" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A rustic burlap sack partially filled with pure white rice grains, resting on a smooth wooden table. The lighting is bright and airy, casting soft shadows that emphasize the texture of the sack and the grains. The environment feels wholesome and traditional yet refined. Colors are dominated by natural earth tones and bright whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_GlUA31CrUfBXVY1lsWPAmziI_PHQp6XrVfAiBKBF8bWscvd4JH9ffAwn9HR0vW5fQP-2SPzL3WuuqoWYQtqiwMZoEMUr3dATOYc1-rageLvkQaPHH2lZg548h2cUDPi90cqXhp9VozLQQveanx4l25DrvDzOFXGdtNZnlaeM_sJRX6pPDqsPiqlaQ87PUGIDYjl6WHXQdBLfFo2wY-4ICwt4H93iaIb0PZTcvfDOo7shd7h_IBFf1lONS5BRtCxj1C2vGBuTT-0"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-2 mb-2 text-label-sm font-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+                            Ikeja City Mall - Shoprite
+                        </div>
+<h3 class="text-body-lg font-body-lg font-semibold text-on-surface mb-2 line-clamp-2 group-hover:text-primary transition-colors">Mama Gold Pure White Rice 1kg Pack</h3>
+<div class="mt-auto pt-4 space-y-4">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">₦ 4,200</span>
+</div>
+<div class="text-right text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1 justify-end">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> Today, 4PM
+                                </div>
+</div>
+<button class="w-full py-3 bg-[#F7F3EB] text-primary border border-primary/20 rounded-[16px] font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span> Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group hover:shadow-level-2 transition-shadow duration-300 flex flex-col h-full border border-transparent hover:border-primary/20">
+<div class="relative aspect-square w-full bg-[#F7F3EB] overflow-hidden flex items-center justify-center p-8">
+<button class="absolute top-4 right-4 z-10 w-10 h-10 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<img alt="Caprice Premium Rice" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully styled bowl of perfectly cooked, fluffy white rice placed on a light beige ceramic plate. Next to it is a sleek, modern, unbranded package of premium rice. The scene is shot in a high-key, modern lighting setup with soft shadows. The aesthetic is clean, appetizing, and luxurious, matching a modern heritage style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2iyI7M_qRQuRbXOQ_9idAb1zulO254GxNoW8D3Xv0aKQg6CphQrii1v_UDFZ7hsF85wM0ws6ny9SsY1L4SerXG0vZ-ZdGSTbjtC0irrkPebkgdrSZ3Mr4LOtUYXhCTbIGE2YdLJlOFegSPc_ehBdDZBMd3QfvUqraPSui16SJgy6-Axr6_CM9n_rbq6TbNVL-ZPr6gO54ogIufQFZL_F4PxAqNTTlIs2aV5m3R1LwxC5Xr4qlPZ8Bgy0QdxNSvS4fPVdUMiM-0Uc"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-2 mb-2 text-label-sm font-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+                            Palms Mall - Spar
+                        </div>
+<h3 class="text-body-lg font-body-lg font-semibold text-on-surface mb-2 line-clamp-2 group-hover:text-primary transition-colors">Caprice Premium Thai Rice - 900g</h3>
+<div class="mt-auto pt-4 space-y-4">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">₦ 4,950</span>
+</div>
+<div class="text-right text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1 justify-end">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> Tomorrow
+                                </div>
+</div>
+<button class="w-full py-3 bg-[#F7F3EB] text-primary border border-primary/20 rounded-[16px] font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span> Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-stack-lg flex justify-center">
+<button class="px-8 py-3 bg-transparent text-on-surface border border-outline-variant rounded-[16px] font-label-md text-label-md hover:bg-surface-variant transition-colors flex items-center gap-2">
+                    Load More AI Results <span class="material-symbols-outlined text-[20px]">expand_more</span>
+</button>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full py-16 px-margin-mobile md:px-margin-desktop mt-auto">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<h2 class="text-headline-sm font-headline-sm text-primary mb-4 font-bold">Novamart</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">© 2024 Novamart Ecosystem. A Modern Heritage Experience.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-3">
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary underline transition-all" href="#">About Novamart</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Mall Partnerships</a>
+</div>
+<div class="col-span-1 flex flex-col gap-3">
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Sustainability</a>
+</div>
+<div class="col-span-1 flex flex-col gap-3">
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary underline transition-all" href="#">Concierge Services</a>
+</div>
+</div>
+</footer>
+</body></html>

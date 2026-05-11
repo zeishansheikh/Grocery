@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Novamart - Explore Malls</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d9eaa1",
+                        "tertiary-fixed": "#d2eca2",
+                        "on-secondary-fixed": "#261a00",
+                        "on-tertiary-fixed": "#131f00",
+                        "on-primary-fixed": "#161e00",
+                        "surface-bright": "#fff9ed",
+                        "primary": "#536127",
+                        "on-surface-variant": "#46483c",
+                        "on-tertiary-container": "#f5ffdd",
+                        "on-primary-fixed-variant": "#3e4c14",
+                        "on-tertiary-fixed-variant": "#394d14",
+                        "primary-fixed-dim": "#bdce88",
+                        "surface-container-highest": "#e9e2d2",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#e3c282",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#647b3d",
+                        "on-secondary-fixed-variant": "#5a430f",
+                        "surface-container-high": "#efe8d8",
+                        "secondary": "#735b25",
+                        "background": "#fff9ed",
+                        "surface-container-low": "#faf3e3",
+                        "inverse-surface": "#333026",
+                        "secondary-fixed": "#ffdea0",
+                        "secondary-container": "#fedb99",
+                        "on-primary-container": "#f9ffdb",
+                        "inverse-primary": "#bdce88",
+                        "surface": "#fff9ed",
+                        "tertiary-fixed-dim": "#b6d088",
+                        "on-error": "#ffffff",
+                        "outline": "#76786a",
+                        "surface-variant": "#e9e2d2",
+                        "primary-container": "#6b7a3d",
+                        "surface-dim": "#e0d9ca",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1e1c12",
+                        "on-secondary-container": "#785f29",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#4c6227",
+                        "surface-tint": "#56642a",
+                        "on-surface": "#1e1c12",
+                        "outline-variant": "#c6c8b8",
+                        "surface-container": "#f4eddd",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f7f0e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "32px",
+                        "stack-lg": "48px",
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "12px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-sm": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "body-lg": ["Manrope"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container flex flex-col min-h-screen">
+<!-- TopNavBar Component -->
+<header class="bg-surface-bright dark:bg-surface-dim border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">
+                Novamart
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+                    Malls
+                </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+                    New Arrivals
+                </a>
+<a class="text-on-surface-variant dark:text-outline-variant font-label-md text-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">
+                    Curated
+                </a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-base md:gap-stack-sm text-primary dark:text-primary-fixed-dim">
+<button aria-label="Location" class="p-2 rounded-full hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">location_on</span>
+</button>
+<button aria-label="Favorites" class="p-2 rounded-full hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">favorite</span>
+</button>
+<button aria-label="Cart" class="p-2 rounded-full hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">shopping_cart</span>
+</button>
+<button aria-label="Account" class="p-2 rounded-full hover:bg-surface-container-highest transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-stack-lg">
+<!-- Page Header -->
+<section class="mb-stack-lg text-center md:text-left">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-on-surface mb-stack-sm">
+                Explore Destinations
+            </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">
+                Discover our curated selection of premium partnered malls. From expansive retail hubs to exclusive luxury boutiques, find exactly what you're looking for.
+            </p>
+</section>
+<!-- Filters Section -->
+<section class="mb-stack-lg bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col md:flex-row gap-gutter items-start md:items-center justify-between border border-surface-variant">
+<div class="flex flex-wrap items-center gap-base w-full md:w-auto">
+<span class="text-label-md font-label-md text-on-surface-variant flex items-center gap-1 mr-2">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                    Filters:
+                </span>
+<!-- City Selector (Dropdown representation) -->
+<button class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full text-label-md font-label-md text-on-surface hover:bg-surface-container-highest transition-colors border border-outline-variant">
+<span>All Cities</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<!-- Popularity Sort -->
+<button class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full text-label-md font-label-md text-on-surface hover:bg-surface-container-highest transition-colors border border-outline-variant">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>Most Popular</span>
+</button>
+</div>
+<!-- Mall Types (Chips) -->
+<div class="flex flex-wrap items-center gap-base w-full md:w-auto">
+<button class="px-4 py-2 rounded-full text-label-md font-label-md bg-primary text-on-primary shadow-sm transition-all hover:bg-primary-container hover:text-on-primary-container">
+                    All Types
+                </button>
+<button class="px-4 py-2 rounded-full text-label-md font-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-highest transition-colors border border-transparent">
+                    Luxury
+                </button>
+<button class="px-4 py-2 rounded-full text-label-md font-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-highest transition-colors border border-transparent">
+                    Supermarket
+                </button>
+<button class="px-4 py-2 rounded-full text-label-md font-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-highest transition-colors border border-transparent">
+                    Retail
+                </button>
+</div>
+</section>
+<!-- Mall Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-lg transition-shadow duration-300 border border-surface-variant">
+<div class="relative h-56 w-full overflow-hidden">
+<img alt="Mall Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A wide architectural exterior shot of a modern luxury shopping mall. The building features clean lines, expansive glass facades, and soft beige stone accents. The lighting is bright and natural, creating a warm, inviting atmosphere typical of a high-end retail destination. Subtle olive green landscaping surrounds the entrance, complementing the modern heritage aesthetic. The image captures a sense of exclusivity and calm, sophisticated commerce in a light-mode environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCia9g-GWiDuDvpBaAlMMAgbSx5xy506Oo_j1eUkDG_8iRyGGBh42i2hlSQrlRFnYv4Lv1gSDzPco2vXJ4dkP4A1UuocXlcRzKY_RhJlP2DbXyd5mlFxSwXi6x9dElv9jOe6f1FbVqoWGwAcqaor7ftdf1tNRJQMID92MyFWFwkczFCDcBaBxwnaHnO068TttzpByLnqMOWScX_BTHojNpjWVH5CsC2y2F3tYIUCWdGe7aN_00gprGWUaGHhXASOqjYtBN2fOlYFK8"/>
+<!-- Inventory Badge -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur text-primary px-3 py-1 rounded-full flex items-center gap-1 shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-[16px] fill text-primary">storefront</span>
+<span class="text-label-sm font-label-sm">High Activity</span>
+</div>
+<!-- Heart Action -->
+<button class="absolute top-4 right-4 p-2 bg-surface-container-lowest/90 backdrop-blur rounded-full text-on-surface-variant hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-start justify-between mb-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface line-clamp-1">Grand Heritage Plaza</h2>
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0 border border-outline-variant">
+<span class="text-label-sm font-label-sm text-primary font-bold">GHP</span>
+</div>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Downtown District, City Center
+                    </p>
+<div class="flex gap-4 mb-stack-md mt-auto">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">STORES</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">245</span>
+</div>
+<div class="flex flex-col border-l border-outline-variant pl-4">
+<span class="text-label-sm font-label-sm text-outline">TYPE</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">Luxury Retail</span>
+</div>
+</div>
+<button class="w-full bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface py-3 rounded-lg text-label-md font-label-md transition-colors border border-outline-variant hover:border-transparent flex items-center justify-center gap-2">
+                        Enter Mall
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-lg transition-shadow duration-300 border border-surface-variant">
+<div class="relative h-56 w-full overflow-hidden">
+<img alt="Mall Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An elegant interior view of a curated boutique shopping arcade. The space is defined by sweeping curves, warm ivory walls, and polished stone floors that reflect soft, diffused sunlight. Lush indoor plants provide touches of organic olive green, adding life to the minimalist architecture. The overall mood is serene and tactile, emphasizing a premium, uncluttered shopping experience perfectly aligned with a modern heritage design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn3UYHNjRyWp0U5GwESdo_eT2r-Hvz9mmud-xQxlbth979PE7xkelNlkdcWErGLWH51mvNEWZTjwOByVf1HlAAbWDxvNf39JsdGKfk2WO8gWJ_VRAUbGgHyyH3jMJGoCFRiC14iAcIAND60KSC-Cu5gjilfVB5AQq-Rb2cn2ReFRHWon0XebFbKJc_KDWNsc8_6Fz7QbIU9WQYQ7ekTHXqsH8R77zJy3-bpxcHEse8fLv_r_XDapgyT3uxO_igqIqf7HXbbqHwCIM"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur text-primary px-3 py-1 rounded-full flex items-center gap-1 shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-[16px] fill text-tertiary">check_circle</span>
+<span class="text-label-sm font-label-sm">Standard Traffic</span>
+</div>
+<button class="absolute top-4 right-4 p-2 bg-surface-container-lowest/90 backdrop-blur rounded-full text-on-surface-variant hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-start justify-between mb-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface line-clamp-1">The Olive Arcade</h2>
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0 border border-outline-variant">
+<span class="text-label-sm font-label-sm text-primary font-bold">OA</span>
+</div>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        West End Arts District
+                    </p>
+<div class="flex gap-4 mb-stack-md mt-auto">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">STORES</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">84</span>
+</div>
+<div class="flex flex-col border-l border-outline-variant pl-4">
+<span class="text-label-sm font-label-sm text-outline">TYPE</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">Boutique</span>
+</div>
+</div>
+<button class="w-full bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface py-3 rounded-lg text-label-md font-label-md transition-colors border border-outline-variant hover:border-transparent flex items-center justify-center gap-2">
+                        Enter Mall
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col group hover:shadow-lg transition-shadow duration-300 border border-surface-variant">
+<div class="relative h-56 w-full overflow-hidden">
+<img alt="Mall Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, airy atrium of a modern lifestyle retail center. Natural light streams in through a large skylight, illuminating the soft beige walls and minimalist shop facades below. The atmosphere is calm and spacious, avoiding the clutter of traditional malls. Subtle gold and olive green accents are visible in the signage and seating areas, reinforcing a premium, modern heritage aesthetic suitable for a relaxed shopping journey." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATSQ-OW01LB50-dCXFbuxLe9x4eu5IBwUEsmkP4hGHMa05T9QvyKYgaodDpHgmd5T7kxhCSk5kDijydWMoyDR50nJ2DCr8vDPcJkib6pGqBSj0RYf_PMWQZJSxQPLwqDi8BQzTsVxG-wM-tcbq2q9lKEJBv095LpRihsueW4lfeg_s0_hUrD2Ip4-bUwrM0fnpAf4VcJuZmK5bgukt0p1Dpu2x4m3xQTSMAdivFGn6oIlXGoclCYlOxMMzhVi61vNZ1UHm6C8zHB8"/>
+<div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur text-primary px-3 py-1 rounded-full flex items-center gap-1 shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-[16px] fill text-primary">local_fire_department</span>
+<span class="text-label-sm font-label-sm">Trending Now</span>
+</div>
+<button class="absolute top-4 right-4 p-2 bg-surface-container-lowest/90 backdrop-blur rounded-full text-on-surface-variant hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-start justify-between mb-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface line-clamp-1">Novamart Central</h2>
+<div class="w-10 h-10 bg-surface-container rounded-lg flex items-center justify-center shrink-0 border border-outline-variant">
+<span class="text-label-sm font-label-sm text-primary font-bold">NMC</span>
+</div>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Financial District
+                    </p>
+<div class="flex gap-4 mb-stack-md mt-auto">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">STORES</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">312</span>
+</div>
+<div class="flex flex-col border-l border-outline-variant pl-4">
+<span class="text-label-sm font-label-sm text-outline">TYPE</span>
+<span class="text-body-md font-body-md text-on-surface font-semibold">Supermarket &amp; Retail</span>
+</div>
+</div>
+<button class="w-full bg-surface-container hover:bg-primary hover:text-on-primary text-on-surface py-3 rounded-lg text-label-md font-label-md transition-colors border border-outline-variant hover:border-transparent flex items-center justify-center gap-2">
+                        Enter Mall
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Load More -->
+<div class="mt-stack-lg flex justify-center">
+<button class="px-8 py-3 rounded-full border border-primary text-primary font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors">
+                Load More Malls
+            </button>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-highest dark:bg-surface-dim mt-auto border-t border-outline-variant">
+<div class="w-full py-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="flex flex-col gap-base">
+<span class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed mb-4">Novamart</span>
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-on-surface">
+                    © 2024 Novamart Ecosystem. A Modern Heritage Experience.
+                </p>
+</div>
+<div class="flex flex-col gap-base">
+<h3 class="text-label-sm font-label-sm text-on-surface mb-2 tracking-widest uppercase">Ecosystem</h3>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">About Novamart</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Mall Partnerships</a>
+</div>
+<div class="flex flex-col gap-base">
+<h3 class="text-label-sm font-label-sm text-on-surface mb-2 tracking-widest uppercase">Legal</h3>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Privacy Policy</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-base">
+<h3 class="text-label-sm font-label-sm text-on-surface mb-2 tracking-widest uppercase">Support</h3>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Concierge Services</a>
+</div>
+</div>
+</footer>
+</body></html>

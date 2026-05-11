@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Novamart - Mall Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d9eaa1",
+                        "tertiary-fixed": "#d2eca2",
+                        "on-secondary-fixed": "#261a00",
+                        "on-tertiary-fixed": "#131f00",
+                        "on-primary-fixed": "#161e00",
+                        "surface-bright": "#fff9ed",
+                        "primary": "#536127",
+                        "on-surface-variant": "#46483c",
+                        "on-tertiary-container": "#f5ffdd",
+                        "on-primary-fixed-variant": "#3e4c14",
+                        "on-tertiary-fixed-variant": "#394d14",
+                        "primary-fixed-dim": "#bdce88",
+                        "surface-container-highest": "#e9e2d2",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#e3c282",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#647b3d",
+                        "on-secondary-fixed-variant": "#5a430f",
+                        "surface-container-high": "#efe8d8",
+                        "secondary": "#735b25",
+                        "background": "#fff9ed",
+                        "surface-container-low": "#faf3e3",
+                        "inverse-surface": "#333026",
+                        "secondary-fixed": "#ffdea0",
+                        "secondary-container": "#fedb99",
+                        "on-primary-container": "#f9ffdb",
+                        "inverse-primary": "#bdce88",
+                        "surface": "#fff9ed",
+                        "tertiary-fixed-dim": "#b6d088",
+                        "on-error": "#ffffff",
+                        "outline": "#76786a",
+                        "surface-variant": "#e9e2d2",
+                        "primary-container": "#6b7a3d",
+                        "surface-dim": "#e0d9ca",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1e1c12",
+                        "on-secondary-container": "#785f29",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#4c6227",
+                        "surface-tint": "#56642a",
+                        "on-surface": "#1e1c12",
+                        "outline-variant": "#c6c8b8",
+                        "surface-container": "#f4eddd",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f7f0e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "32px",
+                        "stack-lg": "48px",
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "12px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-sm": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "body-lg": ["Manrope"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #fff9ed; /* surface */
+            color: #1e1c12; /* on-surface */
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .shadow-level-1 {
+            box-shadow: 0px 10px 30px rgba(107, 122, 61, 0.05);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-surface-bright dark:bg-surface-dim shadow-sm dark:shadow-none w-full">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-8">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">Novamart</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Malls</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-outline-variant text-label-md font-label-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Curated</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-64 bg-[#F7F3EB] border-none rounded-xl py-2 pl-10 pr-4 text-body-md font-body-md focus:ring-1 focus:ring-primary focus:outline-none placeholder-on-surface-variant" placeholder="Search Novamart..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-primary dark:text-primary-fixed-dim">
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 active:scale-95 transition-transform duration-150"><span class="material-symbols-outlined" data-icon="location_on">location_on</span></button>
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 active:scale-95 transition-transform duration-150"><span class="material-symbols-outlined" data-icon="favorite">favorite</span></button>
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 active:scale-95 transition-transform duration-150"><span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span></button>
+<button class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 active:scale-95 transition-transform duration-150"><span class="material-symbols-outlined" data-icon="account_circle">account_circle</span></button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<!-- Mall Header -->
+<header class="relative w-full rounded-[24px] overflow-hidden mb-stack-lg shadow-level-1 bg-[#FFFDF8]">
+<div class="h-64 md:h-96 w-full relative">
+<img alt="Mall Cover" class="w-full h-full object-cover" data-alt="A grand, modern luxury shopping mall interior with soaring glass ceilings and elegant stone floors. The lighting is bright and sophisticated, casting soft shadows across premium retail storefronts. The atmosphere is serene and upscale, reflecting a modern heritage design philosophy. Warm sunlight streams through skylights, highlighting subtle olive green and beige architectural accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQRB1iCboS54F5EdTU8HgWA78dKoBiFjYvuOUxmumnfoqBp50rQUXDPdTZGpYD4X_9LQkWx4hWBHaf2ibf8hXRSOV1diKWdmL_ZKj5kRMvZnGf8br82_NQQdEjp82mu4QpOrJwoWlhRHQduGg-omYZl5grsjoWfLr5rIRlNa2o1bigTgPLBUCEFyZSbXGUeZa5vLjlKjYXxb_I8IIFOHv2nP1i5EB7RShL9vDRAaZGJqjmkVhIjOO1b8II3ZP5ZwRh-jKdqg596gU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex items-end gap-6">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-xl bg-surface p-2 shadow-md border-4 border-surface">
+<img alt="Mall Logo" class="w-full h-full object-contain" data-alt="A minimalist logo design for a luxury mall, featuring clean geometric lines in soft beige and olive green against a white background. The typography is elegant and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0GBaKW2MmhrsEoqkCsy_dI5kn8bHos6vhQ7pLIAqyW0etx_MTgtm38gj3-8uvcyB4zG1OabI3eUZiZ-5B9wE4CDVWXSRydg-Zm3qRBr4MzLCGPb-q6rjzyeh-QCWtuY2DK-YOPnIt2n3SEgxLnKKZNNcQkmsvmdb-xAH5vPZgyTHsXqF46CapTPsRrpVLminly0GEVEgq6AVgup_rTJ7tcHw3WZkI2WuSaL49PGtHJMUBHSidd1uA-Ct4sJXpf8yb0Av3Jny1v5o"/>
+</div>
+<div class="text-white">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg mb-2">The Grand Atrium</h1>
+<div class="flex items-center gap-4 text-body-md font-body-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary-fixed">star</span> 4.9 (2k+ Reviews)</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined">location_on</span> 5th Avenue, Metro Center</span>
+</div>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="bg-[#e3c282] text-[#1F1F1F] px-6 py-3 rounded-xl text-label-md font-label-md flex items-center gap-2 hover:opacity-90 transition-opacity shadow-sm">
+<span class="material-symbols-outlined">auto_awesome</span> AI Floor Guide
+                    </button>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl text-label-md font-label-md flex items-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">directions</span> Directions
+                    </button>
+</div>
+</div>
+</header>
+<!-- Mall Navigation & Search -->
+<section class="flex flex-col md:flex-row gap-6 items-center justify-between mb-stack-lg bg-[#FFFDF8] p-4 rounded-[24px] shadow-level-1">
+<div class="flex gap-2 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar">
+<button class="px-6 py-2 rounded-full bg-primary-container text-on-primary-container text-label-md font-label-md whitespace-nowrap">All Stores</button>
+<button class="px-6 py-2 rounded-full bg-[#EDE6D6] text-on-surface-variant text-label-md font-label-md whitespace-nowrap hover:bg-surface-variant transition-colors">Apparel</button>
+<button class="px-6 py-2 rounded-full bg-[#EDE6D6] text-on-surface-variant text-label-md font-label-md whitespace-nowrap hover:bg-surface-variant transition-colors">Electronics</button>
+<button class="px-6 py-2 rounded-full bg-[#EDE6D6] text-on-surface-variant text-label-md font-label-md whitespace-nowrap hover:bg-surface-variant transition-colors">Dining</button>
+<button class="px-6 py-2 rounded-full bg-[#EDE6D6] text-on-surface-variant text-label-md font-label-md whitespace-nowrap hover:bg-surface-variant transition-colors">Beauty</button>
+</div>
+<div class="relative w-full md:w-96">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-[#F7F3EB] border-none rounded-xl py-3 pl-12 pr-4 text-body-md font-body-md focus:ring-1 focus:ring-primary focus:outline-none placeholder-on-surface-variant" placeholder="Search within The Grand Atrium..." type="text"/>
+</div>
+</section>
+<!-- Featured Collections Bento Grid -->
+<section class="mb-stack-lg">
+<h2 class="text-headline-md font-headline-md text-on-surface mb-stack-md">Curated Edits</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-2 relative rounded-[24px] overflow-hidden h-80 group shadow-level-1 cursor-pointer">
+<img alt="Fashion Edit" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A curated display of high-end fashion garments hanging gracefully on a minimalist clothing rack. The setting is bright and airy, with soft, natural lighting enhancing the textures of the premium fabrics. The color palette revolves around muted earthy tones, soft whites, and subtle olive accents, conveying a sense of modern luxury and quiet elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCijezX3DLmb2fkuBcMRFthsda4zVMm1aDmYwYN-U2LWYtC4IUhUlQcl1rK2GZIvfLx8pu9kxElpzTi-9zW9gYxyG5elQ7_05O1uJ3ufawdbsylv5CPTExfKiGMtxVxGU7j9im6hbUKtozG77xXOqDYJbq8S35DHW34aaPPc9WEsPCBulHDNvFayeLflfOhjw21kwPs87m1pxf74somi2S94jHRpzldv94n30Bj8JpZY6UoSIpgVoMFYcHOTfVxVDwgfo18TRflXK8"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors duration-300"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="inline-block px-3 py-1 bg-surface/90 backdrop-blur-sm rounded-full text-label-sm font-label-sm text-primary mb-3">Autumn Collection</span>
+<h3 class="text-headline-sm font-headline-sm text-white mb-2">Modern Wardrobe Essentials</h3>
+<p class="text-body-md font-body-md text-white/90">Explore timeless pieces from boutique designers.</p>
+</div>
+</div>
+<!-- Stacked Cards -->
+<div class="flex flex-col gap-6">
+<div class="relative rounded-[24px] overflow-hidden h-36 group shadow-level-1 cursor-pointer">
+<img alt="Beauty Edit" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A pristine display of luxury skincare and fragrance bottles arranged meticulously on a smooth, pale stone surface. The lighting is crisp and soft, highlighting the translucent liquids and metallic caps. The overall aesthetic is clean, minimalist, and deeply calming, aligning perfectly with a premium beauty and wellness brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm9cmBdAobnLI6fGUcqlFFpzaBMPUknpkPUKRJz7miNmCXH7-r8CZflSimVlanE6OLCPH5N-F_oD-0pEDmJ1JpVRLZG9OQXiLfUvJJtAMaw6YzdZqMVHVcLLBdGVEycjUGMQtmZ8AD8mMUF4KBXWV4NJlMAvALuFpULUSRtY0RnXZqLLu4Xt8h9uChHFzoNCKaHgADzW5n_vgyOj9V5NrnBroxK6RYlIB7W9mJQUJEc78ijUF0plg4puOKD5GptoopQqqZsay86qc"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors duration-300"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-headline-sm font-headline-sm text-white">Wellness &amp; Beauty</h3>
+</div>
+</div>
+<div class="relative rounded-[24px] overflow-hidden flex-grow group shadow-level-1 cursor-pointer">
+<img alt="Dining Edit" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An inviting, warmly lit artisanal cafe setting featuring a beautifully plated gourmet pastry alongside a perfectly crafted cup of coffee. The table is crafted from rich, dark wood, contrasting gently with elegant, minimalist white ceramic ware. The atmosphere is sophisticated yet cozy, inviting guests to pause and indulge in a premium dining experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRAK-VtlgubYXZjtc4pWc45oE_WICcDAfUaCooV2kJikWw_v3MNGfxsJHQ7L3Noc2aWvZSkRehtIBQMDZZ7WRp8m5nWwYB215optqyXErp9nVTwr2Xx5vdaY_eL5N_HYLLuT9zQOfbZpZSbX-JBx2E-9otz0EYOY_Ioe5UvaOkk-s5CxNhGw9eeec0vbk8mawgSa9FcbuIrph7BOoqlTzCQOS60fDLUrvcL-qBkgKlp7QtXonbpIRV9Cde4v-qxap44dahiulYDpE"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors duration-300"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-headline-sm font-headline-sm text-white">Gastronomy</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Products -->
+<section class="mb-stack-lg">
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="text-headline-md font-headline-md text-on-surface">Trending in The Grand Atrium</h2>
+<a class="text-primary text-label-md font-label-md hover:underline flex items-center" href="#">View All <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Product Card 1 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group">
+<div class="relative h-64 bg-[#F7F3EB] p-6">
+<img alt="Product 1" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="A sleek, minimalist designer handbag crafted from supple olive-green leather. The bag is showcased against a plain, soft beige background, emphasizing its clean lines and premium gold hardware. The lighting is studio-quality, casting subtle, elegant shadows that highlight the material's rich texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgrScwwGU3-A_jfcxwqXLuinyH0rqzxeylv5z-MkAC5TVd8acOVE-SGrWX-RPlME1_P6rggdR4Y5gURjDXN3xJylQYMg_dLz-G8awGGshiB20jZ0uy0NM-I8WcfXz5e-6ORBAvoDrer8-cV1hcMNyxpBdnz_8VeP_YMkemhKgVdZX779alNfI8i9TtOt6ByPKg-v4CEa8OOZIvxyfORVj5x_EiQfo--hjEhQIEbg7rhZvler4JNGcS1WcM6wQBBDVt_k6ErweiNF4"/>
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<div class="p-6">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-1 uppercase tracking-wider">Lumina Boutique</p>
+<h3 class="text-body-md font-body-md text-on-surface font-semibold mb-2 line-clamp-1">Structured Leather Tote</h3>
+<p class="text-body-lg font-body-lg text-primary mb-4">$850</p>
+<button class="w-full bg-transparent border border-outline text-on-surface py-2 rounded-xl text-label-md font-label-md hover:bg-[#F7F3EB] transition-colors">View Details</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group">
+<div class="relative h-64 bg-[#F7F3EB] p-6">
+<img alt="Product 2" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Premium over-ear wireless headphones featuring a sophisticated matte beige finish with polished metal accents. They rest elegantly on a pristine white surface, bathed in bright, soft lighting that accentuates their modern, ergonomic design. The mood is high-tech luxury, appealing to an audiophile with refined aesthetic tastes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzymt0eAFQFiP-bUm-g8K_QKUAdtWV9V0sBx4wgD1gsmmUC_kT_N42Xw8fG8bpKkg4eP1G82WRmK8a8rjDR5mnJlzDgpMDsEx8rjSFwATwvJ3ntPf9aZk1WP3lE4BKwfbE0V3mxQMMUhBdJaeIHFMO5a0lxq6bsS20SEvlZ0YN07IWyJWMtp6pX2uSZ5oJ8TEgpYreXTLeF--a9SaJwwnuBrLym5ZjqNjp6QL0PFoUGq8MsDsdmkofzaCcY6G0Fp9c6cEVIWVSNTc"/>
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<div class="p-6">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-1 uppercase tracking-wider">Sound &amp; Vision</p>
+<h3 class="text-body-md font-body-md text-on-surface font-semibold mb-2 line-clamp-1">Aura Noise-Cancelling Headphones</h3>
+<p class="text-body-lg font-body-lg text-primary mb-4">$320</p>
+<button class="w-full bg-transparent border border-outline text-on-surface py-2 rounded-xl text-label-md font-label-md hover:bg-[#F7F3EB] transition-colors">View Details</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group">
+<div class="relative h-64 bg-[#F7F3EB] p-6">
+<img alt="Product 3" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="A collection of elegant, minimalist ceramic homeware pieces, including a subtle, earthy-toned vase and matching bowls. The arrangement is serene and intentional, set against a soft ivory backdrop with gentle natural light creating soft, elongated shadows. The aesthetic is organic, tactile, and distinctly modern heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtZAQF9-50x6qyUaW0f1APamIG6kQhJMzQJLSNyaIz62go2Dz2A6Vs9jPtpbhBodMZxwv3F_IPZY09Mq2tNfGr8ZaguCimUd9C4XG6N5lWTr3bsT-vQEoFx1QdYdtrDW_gRmEVBBRP6MjLEg_0t60B9rMItSefbho7nYKjRmlw2cexyixaDyzI_rPmyuSZFfRF_hzu8e8OeltpM-aKbADcmBI60uGZUqC8aqa9GKoZGtMeROef7K9wgeeseV031RrOYDW6OQQyG6c"/>
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<div class="p-6">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-1 uppercase tracking-wider">Habitat Decor</p>
+<h3 class="text-body-md font-body-md text-on-surface font-semibold mb-2 line-clamp-1">Artisan Ceramic Vase Set</h3>
+<p class="text-body-lg font-body-lg text-primary mb-4">$145</p>
+<button class="w-full bg-transparent border border-outline text-on-surface py-2 rounded-xl text-label-md font-label-md hover:bg-[#F7F3EB] transition-colors">View Details</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-[#FFFDF8] rounded-[24px] shadow-level-1 overflow-hidden group">
+<div class="relative h-64 bg-[#F7F3EB] p-6">
+<img alt="Product 4" class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="A classic, sophisticated men's wristwatch featuring a minimalist white dial and a premium textured brown leather strap. The watch is presented on a soft beige fabric surface, illuminated by warm, diffused light that highlights the fine craftsmanship of the metal casing and the subtle grain of the leather." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJtR8ei1Eem9EgqU55EePjZ5Qbq1fD5hki9m22PTb0IvQ4N0kQ1MFIO5nHxmwH_elF06ate-H8mmqUbQARGpbaFqGUTOV25hbKR8Zfex4F7gHV0TqM5mxRGxKCf8IU5xZfezQ55-bK-XiUrdbu8PQNDkif-_rgFi5oIgMa9V-DIpMZRJAJnSmay6QAHE88eUnX8Ti3n5gX5dpM24vIqPRXN9EgC3a8ihGVf4qmEQX91Un77mkSit1oUpgALP79pG04ZHqjJPeAe14"/>
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<div class="p-6">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-1 uppercase tracking-wider">Chronos Timepieces</p>
+<h3 class="text-body-md font-body-md text-on-surface font-semibold mb-2 line-clamp-1">Heritage Minimalist Watch</h3>
+<p class="text-body-lg font-body-lg text-primary mb-4">$590</p>
+<button class="w-full bg-transparent border border-outline text-on-surface py-2 rounded-xl text-label-md font-label-md hover:bg-[#F7F3EB] transition-colors">View Details</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Directory Banner -->
+<section class="bg-primary-container text-on-primary-container rounded-[24px] p-8 md:p-12 shadow-level-1 flex flex-col md:flex-row items-center justify-between gap-8 mb-stack-lg">
+<div class="md:w-1/2">
+<span class="inline-block px-3 py-1 bg-white/20 rounded-full text-label-sm font-label-sm mb-4">Concierge Services</span>
+<h2 class="text-display-lg-mobile md:text-headline-md font-headline-md mb-4">Plan Your Visit</h2>
+<p class="text-body-md font-body-md opacity-90 mb-6 max-w-md">Use our AI-powered directory to find specific stores, check wait times for premium dining, and book personal shopping appointments.</p>
+<button class="bg-[#FFFDF8] text-primary px-8 py-4 rounded-xl text-label-md font-label-md font-bold hover:bg-surface-variant transition-colors flex items-center gap-2">
+                    Open Directory <span class="material-symbols-outlined">map</span>
+</button>
+</div>
+<div class="md:w-1/2 h-64 rounded-xl overflow-hidden relative shadow-inner">
+<img alt="Interactive Map" class="w-full h-full object-cover opacity-80" data-alt="A stylized, minimalist architectural blueprint or floor plan of a large luxury shopping mall. The design uses elegant, fine lines in soft olive green and gold against a muted beige background. Subtle glowing points suggest an interactive, digital interface overlay, indicating a smart, AI-driven navigation system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBXPYFZd8ouLoJG2gzUJIrKJeLSmEUDY87LiZ_D74xHhjJVOk1QKwWhJ5fbcJOA7F8hlaM0pxVlw-ChzmM7-2LDnSetiO3ZlpVVnnst2tFiDBMyKHY58CpMAPpxK_301GiTDitwXiwak5W7FqvKl_PaJAecws1fuWw9bIQs_sOIysfUEnSnlltkH7fhM9osTLI_STmVHyiwAvVrcaVw5GY3tzN3Xk-BOwLqp9KNjcAv0RBgNPztd39DCAW0imFV-hAg0jsRk-3x4A"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/80 to-transparent"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-dim full-width bottom-0 mt-auto">
+<div class="w-full py-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div>
+<a class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed mb-4 block" href="#">Novamart</a>
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-on-surface mb-6">A Modern Heritage Experience.</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface">© 2024 Novamart Ecosystem.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-on-surface font-bold uppercase tracking-wider mb-2">Platform</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">About Novamart</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Mall Partnerships</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-on-surface font-bold uppercase tracking-wider mb-2">Legal</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Privacy Policy</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-md font-label-md text-on-surface font-bold uppercase tracking-wider mb-2">Services</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed underline transition-all" href="#">Concierge Services</a>
+</div>
+</div>
+</footer>
+</body></html>
